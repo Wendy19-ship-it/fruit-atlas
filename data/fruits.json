@@ -1,0 +1,2248 @@
+[
+  {
+    "id": "F001",
+    "name": "苹果",
+    "category": "仁果类",
+    "aliases": [
+      "苹果",
+      "红富士",
+      "嘎啦",
+      "青苹果"
+    ],
+    "varieties": [
+      "红富士",
+      "嘎啦",
+      "青苹果"
+    ],
+    "regions": [
+      "山东",
+      "陕西",
+      "山西"
+    ],
+    "season_note": "秋季采收，冷藏供应期较长",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F002",
+    "name": "梨",
+    "category": "仁果类",
+    "aliases": [
+      "梨",
+      "雪花梨",
+      "皇冠梨",
+      "鸭梨",
+      "秋月梨"
+    ],
+    "varieties": [
+      "雪花梨",
+      "皇冠梨",
+      "鸭梨",
+      "秋月梨"
+    ],
+    "regions": [
+      "河北",
+      "山东",
+      "安徽",
+      "新疆"
+    ],
+    "season_note": "不同品种采收期差异明显",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F003",
+    "name": "山楂",
+    "category": "仁果类",
+    "aliases": [
+      "山楂",
+      "大果山楂",
+      "山里红"
+    ],
+    "varieties": [
+      "大果山楂",
+      "山里红"
+    ],
+    "regions": [
+      "山东",
+      "河北",
+      "山西"
+    ],
+    "season_note": "秋季为主要采收季",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F004",
+    "name": "枇杷",
+    "category": "仁果类",
+    "aliases": [
+      "枇杷",
+      "白肉枇杷",
+      "红肉枇杷",
+      "白玉枇杷"
+    ],
+    "varieties": [
+      "白肉枇杷",
+      "红肉枇杷",
+      "白玉枇杷"
+    ],
+    "regions": [
+      "浙江",
+      "福建",
+      "四川"
+    ],
+    "season_note": "春末初夏上市较常见",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F005",
+    "name": "桃",
+    "category": "核果类",
+    "aliases": [
+      "桃",
+      "水蜜桃",
+      "黄桃",
+      "油桃",
+      "蟠桃"
+    ],
+    "varieties": [
+      "水蜜桃",
+      "黄桃",
+      "油桃",
+      "蟠桃"
+    ],
+    "regions": [
+      "江苏",
+      "浙江",
+      "山东",
+      "陕西"
+    ],
+    "season_note": "夏季为主要上市季，品种差异明显",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F006",
+    "name": "李子",
+    "category": "核果类",
+    "aliases": [
+      "李子",
+      "青脆李",
+      "蜂糖李",
+      "黑布林"
+    ],
+    "varieties": [
+      "青脆李",
+      "蜂糖李",
+      "黑布林"
+    ],
+    "regions": [
+      "四川",
+      "贵州",
+      "浙江"
+    ],
+    "season_note": "夏季上市较常见",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F007",
+    "name": "杏",
+    "category": "核果类",
+    "aliases": [
+      "杏",
+      "鲜杏",
+      "吊干杏"
+    ],
+    "varieties": [
+      "鲜杏",
+      "吊干杏"
+    ],
+    "regions": [
+      "新疆",
+      "河北",
+      "山西"
+    ],
+    "season_note": "初夏至盛夏因产区而异",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F008",
+    "name": "樱桃",
+    "category": "核果类",
+    "aliases": [
+      "樱桃",
+      "中国樱桃",
+      "美早",
+      "红灯"
+    ],
+    "varieties": [
+      "中国樱桃",
+      "美早",
+      "红灯"
+    ],
+    "regions": [
+      "山东",
+      "辽宁",
+      "陕西"
+    ],
+    "season_note": "春末至初夏为常见上市期",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F009",
+    "name": "杨梅",
+    "category": "核果类",
+    "aliases": [
+      "杨梅",
+      "东魁杨梅",
+      "荸荠种杨梅"
+    ],
+    "varieties": [
+      "东魁杨梅",
+      "荸荠种杨梅"
+    ],
+    "regions": [
+      "浙江",
+      "福建",
+      "江苏"
+    ],
+    "season_note": "初夏上市，鲜果不耐储藏",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F010",
+    "name": "青梅",
+    "category": "核果类",
+    "aliases": [
+      "青梅",
+      "青梅",
+      "白粉梅"
+    ],
+    "varieties": [
+      "青梅",
+      "白粉梅"
+    ],
+    "regions": [
+      "福建",
+      "广东",
+      "浙江"
+    ],
+    "season_note": "春末至初夏采收较常见",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F011",
+    "name": "草莓",
+    "category": "浆果类",
+    "aliases": [
+      "草莓",
+      "红颜",
+      "章姬",
+      "香野",
+      "白草莓"
+    ],
+    "varieties": [
+      "红颜",
+      "章姬",
+      "香野",
+      "白草莓"
+    ],
+    "regions": [
+      "全国多地设施栽培"
+    ],
+    "season_note": "设施栽培使供应期延长",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F012",
+    "name": "蓝莓",
+    "category": "浆果类",
+    "aliases": [
+      "蓝莓",
+      "兔眼",
+      "北高丛",
+      "南高丛蓝莓"
+    ],
+    "varieties": [
+      "兔眼",
+      "北高丛",
+      "南高丛蓝莓"
+    ],
+    "regions": [
+      "云南",
+      "辽宁",
+      "山东",
+      "江苏"
+    ],
+    "season_note": "产区与品种影响成熟期",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F013",
+    "name": "树莓",
+    "category": "浆果类",
+    "aliases": [
+      "树莓",
+      "红树莓",
+      "黑树莓"
+    ],
+    "varieties": [
+      "红树莓",
+      "黑树莓"
+    ],
+    "regions": [
+      "东北",
+      "华东等地"
+    ],
+    "season_note": "夏季结果较常见，依品种而异",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F014",
+    "name": "黑莓",
+    "category": "浆果类",
+    "aliases": [
+      "黑莓",
+      "黑莓"
+    ],
+    "varieties": [
+      "黑莓"
+    ],
+    "regions": [
+      "部分引种栽培区"
+    ],
+    "season_note": "需按产区核验",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F015",
+    "name": "桑葚",
+    "category": "浆果类",
+    "aliases": [
+      "桑葚",
+      "白桑葚",
+      "紫桑葚"
+    ],
+    "varieties": [
+      "白桑葚",
+      "紫桑葚"
+    ],
+    "regions": [
+      "全国多地"
+    ],
+    "season_note": "春末初夏较常见",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F016",
+    "name": "葡萄",
+    "category": "浆果类",
+    "aliases": [
+      "葡萄",
+      "巨峰",
+      "阳光玫瑰",
+      "夏黑",
+      "玫瑰香",
+      "红提"
+    ],
+    "varieties": [
+      "巨峰",
+      "阳光玫瑰",
+      "夏黑",
+      "玫瑰香",
+      "红提"
+    ],
+    "regions": [
+      "新疆",
+      "河北",
+      "山东",
+      "云南"
+    ],
+    "season_note": "夏末秋季常见，设施和贮藏影响供应",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F017",
+    "name": "猕猴桃",
+    "category": "浆果类",
+    "aliases": [
+      "猕猴桃",
+      "中华猕猴桃",
+      "红心",
+      "黄心",
+      "美味猕猴桃"
+    ],
+    "varieties": [
+      "中华猕猴桃",
+      "红心",
+      "黄心",
+      "美味猕猴桃"
+    ],
+    "regions": [
+      "陕西",
+      "四川",
+      "贵州",
+      "湖南"
+    ],
+    "season_note": "秋季采收，贮藏供应可延长",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F018",
+    "name": "橘/柑",
+    "category": "柑橘类",
+    "aliases": [
+      "橘/柑",
+      "砂糖橘",
+      "蜜橘",
+      "椪柑",
+      "沃柑",
+      "春见"
+    ],
+    "varieties": [
+      "砂糖橘",
+      "蜜橘",
+      "椪柑",
+      "沃柑",
+      "春见"
+    ],
+    "regions": [
+      "广西",
+      "广东",
+      "浙江",
+      "四川"
+    ],
+    "season_note": "秋冬为常见供应季，晚熟品种延长供应",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F019",
+    "name": "橙",
+    "category": "柑橘类",
+    "aliases": [
+      "橙",
+      "脐橙",
+      "血橙",
+      "甜橙"
+    ],
+    "varieties": [
+      "脐橙",
+      "血橙",
+      "甜橙"
+    ],
+    "regions": [
+      "江西",
+      "湖南",
+      "湖北",
+      "重庆"
+    ],
+    "season_note": "不同品种跨越秋冬春",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F020",
+    "name": "柚子",
+    "category": "柑橘类",
+    "aliases": [
+      "柚子",
+      "沙田柚",
+      "琯溪蜜柚",
+      "红心柚"
+    ],
+    "varieties": [
+      "沙田柚",
+      "琯溪蜜柚",
+      "红心柚"
+    ],
+    "regions": [
+      "广西",
+      "福建",
+      "广东"
+    ],
+    "season_note": "秋冬上市较常见",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F021",
+    "name": "柠檬",
+    "category": "柑橘类",
+    "aliases": [
+      "柠檬",
+      "尤力克柠檬",
+      "香水柠檬"
+    ],
+    "varieties": [
+      "尤力克柠檬",
+      "香水柠檬"
+    ],
+    "regions": [
+      "四川",
+      "云南",
+      "广东"
+    ],
+    "season_note": "多地可全年供应，产季因地而异",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F022",
+    "name": "金桔",
+    "category": "柑橘类",
+    "aliases": [
+      "金桔",
+      "脆皮金桔",
+      "滑皮金桔"
+    ],
+    "varieties": [
+      "脆皮金桔",
+      "滑皮金桔"
+    ],
+    "regions": [
+      "广西",
+      "江西",
+      "浙江"
+    ],
+    "season_note": "秋冬季较常见",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F023",
+    "name": "香蕉",
+    "category": "热带水果",
+    "aliases": [
+      "香蕉",
+      "粉蕉",
+      "小米蕉",
+      "国产香蕉"
+    ],
+    "varieties": [
+      "粉蕉",
+      "小米蕉",
+      "国产香蕉"
+    ],
+    "regions": [
+      "海南",
+      "广东",
+      "广西",
+      "云南"
+    ],
+    "season_note": "多地全年供应",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F024",
+    "name": "芒果",
+    "category": "热带水果",
+    "aliases": [
+      "芒果",
+      "贵妃芒",
+      "台农1号",
+      "凯特芒",
+      "金煌芒"
+    ],
+    "varieties": [
+      "贵妃芒",
+      "台农1号",
+      "凯特芒",
+      "金煌芒"
+    ],
+    "regions": [
+      "海南",
+      "广西",
+      "云南"
+    ],
+    "season_note": "不同产区与品种上市期错开",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F025",
+    "name": "菠萝",
+    "category": "热带水果",
+    "aliases": [
+      "菠萝",
+      "巴厘菠萝",
+      "金钻凤梨",
+      "台农系列"
+    ],
+    "varieties": [
+      "巴厘菠萝",
+      "金钻凤梨",
+      "台农系列"
+    ],
+    "regions": [
+      "广东",
+      "海南",
+      "广西"
+    ],
+    "season_note": "春夏供应较常见，产区有差异",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F026",
+    "name": "木瓜",
+    "category": "热带水果",
+    "aliases": [
+      "木瓜",
+      "番木瓜",
+      "红心木瓜"
+    ],
+    "varieties": [
+      "番木瓜",
+      "红心木瓜"
+    ],
+    "regions": [
+      "海南",
+      "广东",
+      "广西"
+    ],
+    "season_note": "多地可供应较长时间",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F027",
+    "name": "荔枝",
+    "category": "热带水果",
+    "aliases": [
+      "荔枝",
+      "妃子笑",
+      "桂味",
+      "糯米糍",
+      "白糖罂"
+    ],
+    "varieties": [
+      "妃子笑",
+      "桂味",
+      "糯米糍",
+      "白糖罂"
+    ],
+    "regions": [
+      "广东",
+      "广西",
+      "福建",
+      "海南"
+    ],
+    "season_note": "初夏至盛夏，品种上市期不同",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F028",
+    "name": "龙眼",
+    "category": "热带水果",
+    "aliases": [
+      "龙眼",
+      "石硖龙眼",
+      "储良龙眼"
+    ],
+    "varieties": [
+      "石硖龙眼",
+      "储良龙眼"
+    ],
+    "regions": [
+      "广西",
+      "广东",
+      "福建"
+    ],
+    "season_note": "夏末秋季较常见",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F029",
+    "name": "榴莲",
+    "category": "热带水果",
+    "aliases": [
+      "榴莲",
+      "金枕",
+      "猫山王",
+      "干尧"
+    ],
+    "varieties": [
+      "金枕",
+      "猫山王",
+      "干尧"
+    ],
+    "regions": [
+      "进口为主"
+    ],
+    "season_note": "进口供应与产地季节相关",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F030",
+    "name": "山竹",
+    "category": "热带水果",
+    "aliases": [
+      "山竹",
+      "山竹"
+    ],
+    "varieties": [
+      "山竹"
+    ],
+    "regions": [
+      "进口为主"
+    ],
+    "season_note": "进口供应期与产地季节相关",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F031",
+    "name": "火龙果",
+    "category": "热带水果",
+    "aliases": [
+      "火龙果",
+      "红心火龙果",
+      "白心火龙果"
+    ],
+    "varieties": [
+      "红心火龙果",
+      "白心火龙果"
+    ],
+    "regions": [
+      "广西",
+      "广东",
+      "云南"
+    ],
+    "season_note": "设施与产区影响供应期",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F032",
+    "name": "百香果",
+    "category": "热带水果",
+    "aliases": [
+      "百香果",
+      "紫果",
+      "黄果百香果"
+    ],
+    "varieties": [
+      "紫果",
+      "黄果百香果"
+    ],
+    "regions": [
+      "广西",
+      "云南",
+      "福建"
+    ],
+    "season_note": "夏秋较常见，供应期因地而异",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F033",
+    "name": "番石榴",
+    "category": "热带水果",
+    "aliases": [
+      "番石榴",
+      "珍珠番石榴",
+      "红心番石榴"
+    ],
+    "varieties": [
+      "珍珠番石榴",
+      "红心番石榴"
+    ],
+    "regions": [
+      "海南",
+      "广东",
+      "广西"
+    ],
+    "season_note": "部分产区可较长时间供应",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F034",
+    "name": "莲雾",
+    "category": "热带水果",
+    "aliases": [
+      "莲雾",
+      "黑金刚莲雾",
+      "粉红莲雾"
+    ],
+    "varieties": [
+      "黑金刚莲雾",
+      "粉红莲雾"
+    ],
+    "regions": [
+      "海南",
+      "台湾地区"
+    ],
+    "season_note": "产区、品种和栽培方式影响产期",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F035",
+    "name": "杨桃",
+    "category": "热带水果",
+    "aliases": [
+      "杨桃",
+      "甜杨桃",
+      "酸杨桃"
+    ],
+    "varieties": [
+      "甜杨桃",
+      "酸杨桃"
+    ],
+    "regions": [
+      "广东",
+      "广西",
+      "福建"
+    ],
+    "season_note": "热区可多季结果",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F036",
+    "name": "菠萝蜜",
+    "category": "热带水果",
+    "aliases": [
+      "菠萝蜜",
+      "干苞",
+      "湿苞菠萝蜜"
+    ],
+    "varieties": [
+      "干苞",
+      "湿苞菠萝蜜"
+    ],
+    "regions": [
+      "海南",
+      "广东",
+      "广西"
+    ],
+    "season_note": "热区季节性明显",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F037",
+    "name": "西瓜",
+    "category": "瓜类",
+    "aliases": [
+      "西瓜",
+      "8424",
+      "麒麟西瓜",
+      "黑美人"
+    ],
+    "varieties": [
+      "8424",
+      "麒麟西瓜",
+      "黑美人"
+    ],
+    "regions": [
+      "全国多地"
+    ],
+    "season_note": "露地与设施种植使上市期跨度较大",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F038",
+    "name": "甜瓜",
+    "category": "瓜类",
+    "aliases": [
+      "甜瓜",
+      "薄皮甜瓜",
+      "厚皮甜瓜",
+      "羊角蜜"
+    ],
+    "varieties": [
+      "薄皮甜瓜",
+      "厚皮甜瓜",
+      "羊角蜜"
+    ],
+    "regions": [
+      "华北",
+      "华东",
+      "西北"
+    ],
+    "season_note": "春夏至秋季因产区而异",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F039",
+    "name": "哈密瓜",
+    "category": "瓜类",
+    "aliases": [
+      "哈密瓜",
+      "西州蜜",
+      "网纹瓜"
+    ],
+    "varieties": [
+      "西州蜜",
+      "网纹瓜"
+    ],
+    "regions": [
+      "新疆",
+      "甘肃"
+    ],
+    "season_note": "夏秋采收较常见，贮藏影响供应",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F040",
+    "name": "柿子",
+    "category": "其他",
+    "aliases": [
+      "柿子",
+      "脆柿",
+      "磨盘柿",
+      "火晶柿"
+    ],
+    "varieties": [
+      "脆柿",
+      "磨盘柿",
+      "火晶柿"
+    ],
+    "regions": [
+      "陕西",
+      "山西",
+      "广西"
+    ],
+    "season_note": "秋季上市较常见",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F041",
+    "name": "石榴",
+    "category": "其他",
+    "aliases": [
+      "石榴",
+      "突尼斯软籽石榴",
+      "大籽石榴"
+    ],
+    "varieties": [
+      "突尼斯软籽石榴",
+      "大籽石榴"
+    ],
+    "regions": [
+      "陕西",
+      "四川",
+      "云南"
+    ],
+    "season_note": "秋季上市较常见",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F042",
+    "name": "无花果",
+    "category": "其他",
+    "aliases": [
+      "无花果",
+      "青皮无花果",
+      "波姬红"
+    ],
+    "varieties": [
+      "青皮无花果",
+      "波姬红"
+    ],
+    "regions": [
+      "山东",
+      "新疆",
+      "江苏"
+    ],
+    "season_note": "夏秋结果，产区和批次不同",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F043",
+    "name": "枣",
+    "category": "其他",
+    "aliases": [
+      "枣",
+      "冬枣",
+      "鲜枣",
+      "灰枣"
+    ],
+    "varieties": [
+      "冬枣",
+      "鲜枣",
+      "灰枣"
+    ],
+    "regions": [
+      "山东",
+      "河北",
+      "陕西",
+      "新疆"
+    ],
+    "season_note": "鲜枣秋季较常见；干枣另计",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F044",
+    "name": "椰子",
+    "category": "其他",
+    "aliases": [
+      "椰子",
+      "青椰",
+      "老椰"
+    ],
+    "varieties": [
+      "青椰",
+      "老椰"
+    ],
+    "regions": [
+      "海南及进口补充"
+    ],
+    "season_note": "全年市场供应不等于全年自然成熟",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F045",
+    "name": "余甘子",
+    "category": "其他",
+    "aliases": [
+      "余甘子",
+      "油甘果"
+    ],
+    "varieties": [
+      "油甘果"
+    ],
+    "regions": [
+      "广东",
+      "福建",
+      "云南"
+    ],
+    "season_note": "产季需按产区核验",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F046",
+    "name": "沙棘",
+    "category": "其他",
+    "aliases": [
+      "沙棘",
+      "沙棘果"
+    ],
+    "varieties": [
+      "沙棘果"
+    ],
+    "regions": [
+      "内蒙古",
+      "新疆",
+      "甘肃"
+    ],
+    "season_note": "秋季采收较常见",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F047",
+    "name": "鲜莲子",
+    "category": "其他",
+    "aliases": [
+      "鲜莲子",
+      "鲜莲子"
+    ],
+    "varieties": [
+      "鲜莲子"
+    ],
+    "regions": [
+      "湖南",
+      "湖北",
+      "江西"
+    ],
+    "season_note": "夏季上市较常见",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F048",
+    "name": "红毛丹",
+    "category": "热带水果",
+    "aliases": [
+      "红毛丹",
+      "红毛丹"
+    ],
+    "varieties": [
+      "红毛丹"
+    ],
+    "regions": [
+      "进口为主"
+    ],
+    "season_note": "进口供应受产地季节影响",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  },
+  {
+    "id": "F049",
+    "name": "番荔枝",
+    "category": "热带水果",
+    "aliases": [
+      "番荔枝",
+      "普通番荔枝",
+      "凤梨释迦"
+    ],
+    "varieties": [
+      "普通番荔枝",
+      "凤梨释迦"
+    ],
+    "regions": [
+      "海南及进口补充"
+    ],
+    "season_note": "品种与产地差异较大",
+    "nutrition": {
+      "basis": "每100g可食部",
+      "food_state": "鲜果；具体去皮/带皮口径待核验",
+      "energy_kcal": null,
+      "carbohydrate_g": null,
+      "total_sugars_g": null,
+      "dietary_fiber_g": null,
+      "vitamin_c_mg": null,
+      "potassium_mg": null,
+      "verification": "待核验",
+      "source_ids": []
+    },
+    "washing": {
+      "summary": "通用建议：食用前用流动饮用水充分冲洗；切分前先清洁表面和器具。具体方法需按水果特性核验。",
+      "verification": "通用提示，待逐果核验"
+    },
+    "storage": {
+      "summary": "储存条件需结合品种、成熟度、温度和是否切开判断；切开后及时冷藏并尽快食用。",
+      "verification": "待逐果核验"
+    },
+    "serving": {
+      "summary": "整果优先；摄入量应结合全天饮食和个人情况。",
+      "verification": "待逐果核验"
+    },
+    "data_status": "初始目录；营养与专项建议尚未完成逐项核验"
+  }
+]

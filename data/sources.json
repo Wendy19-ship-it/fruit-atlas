@@ -1,0 +1,58 @@
+[
+  {
+    "id": "SRC-CNS-DG2022",
+    "name": "中国居民膳食指南（2022）",
+    "organization": "中国营养学会",
+    "level": "A",
+    "url": "https://dg.cnsoc.org/",
+    "use": "一般人群膳食模式与水果摄入建议；正式引用时核对原文章节。"
+  },
+  {
+    "id": "SRC-CFCT",
+    "name": "中国食物成分表（实际采用版本）",
+    "organization": "权威食物成分数据出版/研究机构",
+    "level": "A",
+    "url": null,
+    "use": "营养成分；必须记录版本、条目、食品状态和可食部口径。"
+  },
+  {
+    "id": "SRC-PHDSC",
+    "name": "公共卫生科学数据中心",
+    "organization": "公共卫生科学数据平台",
+    "level": "A",
+    "url": "https://www.phsciencedata.cn/Share/",
+    "use": "检索营养与公共卫生数据；需确认具体数据集和版本。"
+  },
+  {
+    "id": "SRC-NHC",
+    "name": "国家卫生健康委员会",
+    "organization": "国家卫生健康委员会",
+    "level": "A",
+    "url": "https://www.nhc.gov.cn/",
+    "use": "食品安全国家标准及官方健康信息；核对标准现行状态。"
+  },
+  {
+    "id": "SRC-MARA",
+    "name": "农业农村部",
+    "organization": "农业农村部",
+    "level": "A",
+    "url": "https://www.moa.gov.cn/",
+    "use": "水果品种、产区、生产与采收信息；按地区和年份核验。"
+  },
+  {
+    "id": "SRC-SAMR",
+    "name": "国家市场监督管理总局",
+    "organization": "国家市场监督管理总局",
+    "level": "A",
+    "url": "https://www.samr.gov.cn/",
+    "use": "食品安全监管、抽检和标准信息。"
+  },
+  {
+    "id": "SRC-FDA-PRODUCE",
+    "name": "Selecting and Serving Produce Safely",
+    "organization": "U.S. Food and Drug Administration",
+    "level": "B",
+    "url": "https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables",
+    "use": "果蔬清洗的补充参考，不替代中国法规。"
+  }
+]
