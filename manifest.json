@@ -1,0 +1,18 @@
+{
+  "name": "果实物语 · 四季水果图鉴",
+  "short_name": "果实物语",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbfaf5",
+  "theme_color": "#52765d",
+  "description": "四季水果百科、营养知识与个人食用记录",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

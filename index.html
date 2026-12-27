@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#52765d"><meta name="description" content="果实物语：四季水果百科、营养知识与个人食用记录">
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="assets/css/style.css">
+<title>果实物语 · 四季水果图鉴</title>
+</head>
+<body>
+<header class="topbar"><div class="brand"><span class="brand-mark">✿</span><div><strong>果实物语</strong><small>SEASONAL FRUIT ATLAS</small></div></div><button id="installBtn" class="quiet hidden">安装应用</button></header>
+<main>
+<section class="hero"><div class="hero-copy"><p class="eyebrow">A LITTLE JOURNAL OF FRUITS</p><h1>把四季的果实，<br>慢慢收进生活。</h1><p>认识水果，也认识每一份食物背后的营养与自然。</p></div><div class="hero-art" aria-hidden="true"><span>🍊</span><span>🍐</span><span>🍓</span><i>✦</i></div></section>
+<nav class="tabs" aria-label="主导航">
+<button class="tab active" data-page="home">发现</button><button class="tab" data-page="library">水果图鉴</button><button class="tab" data-page="learn">营养课堂</button><button class="tab" data-page="diary">食用记录</button><button class="tab" data-page="favorites">我的收藏</button><button class="tab" data-page="tools">对比与计算</button>
+</nav>
+<section id="page-home" class="page active">
+<div class="section-head"><div><p class="eyebrow">SEASONAL GUIDE</p><h2 id="seasonTitle">当季果实</h2></div><span id="todayLabel" class="muted"></span></div>
+<div class="season-switch" id="seasonSwitch"><button data-season="春">春</button><button data-season="夏">夏</button><button data-season="秋">秋</button><button data-season="冬">冬</button></div>
+<div id="seasonGrid" class="fruit-grid"></div>
+<div class="section-head"><div><p class="eyebrow">EXPLORE</p><h2>从这里开始</h2></div></div>
+<div class="feature-grid"><button class="feature" data-goto="library"><span>⌕</span><b>查找水果</b><small>名称、品种与分类</small></button><button class="feature" data-goto="learn"><span>◌</span><b>营养小课</b><small>读懂糖、纤维与维生素</small></button><button class="feature" data-goto="diary"><span>＋</span><b>记录今天</b><small>留下自己的水果日记</small></button></div>
+</section>
+<section id="page-library" class="page">
+<div class="section-head"><div><p class="eyebrow">FRUIT LIBRARY</p><h2>水果图鉴</h2><p class="muted">按名称、别名或品种搜索</p></div></div>
+<div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="试试搜索：阳光玫瑰、冬枣、芒果…"></div>
+<div class="filters" id="categoryFilters"><button class="filter active" data-cat="全部">全部</button><button class="filter" data-cat="仁果类">仁果</button><button class="filter" data-cat="核果类">核果</button><button class="filter" data-cat="浆果类">浆果</button><button class="filter" data-cat="柑橘类">柑橘</button><button class="filter" data-cat="热带水果">热带</button><button class="filter" data-cat="瓜类">瓜类</button><button class="filter" data-cat="其他">其他</button></div>
+<div id="libraryGrid" class="fruit-grid"></div>
+</section>
+<section id="page-detail" class="page"><button class="back" id="backLibrary">← 返回图鉴</button><div id="fruitDetail"></div></section>
+<section id="page-learn" class="page">
+<div class="section-head"><div><p class="eyebrow">NUTRITION NOTES</p><h2>营养课堂</h2><p class="muted">把常见说法拆开看，依据比结论更重要。</p></div></div>
+<div class="lesson-list">
+<article class="lesson"><span class="lesson-no">01</span><div><h3>碳水化合物、总糖与果糖</h3><p>碳水化合物是更大的类别，总糖是其中一部分；果糖只是单糖的一种。三者不能互相替代。</p><small>知识状态：基础概念；具体水果数值需查证成分表。</small></div></article>
+<article class="lesson"><span class="lesson-no">02</span><div><h3>GI 与 GL 不是一回事</h3><p>GI描述含碳水食物引起血糖反应的相对速度；GL还考虑实际摄入份量中的可利用碳水。单看GI不足以判断一份水果的实际影响。</p><small>知识状态：概念说明；个体反应存在差异。</small></div></article>
+<article class="lesson"><span class="lesson-no">03</span><div><h3>水果越甜，营养越好吗？</h3><p>不一定。甜度受糖、有机酸、成熟度和品种影响，不能单独代表维生素、矿物质或膳食纤维水平。</p><small>知识状态：一般性解释；具体比较需有同口径检测数据。</small></div></article>
+<article class="lesson"><span class="lesson-no">04</span><div><h3>整果、果汁与果干</h3><p>加工会改变食物结构、含水量和进食速度。果汁、果干与鲜整果不宜简单按重量等量替换。</p><small>知识状态：一般性营养原则。</small></div></article>
+<article class="lesson"><span class="lesson-no">05</span><div><h3>水果怎么洗？</h3><p>通常建议在食用前用流动饮用水清洗。需要切分时先洗外表面，并保持刀具、砧板清洁。不建议用洗洁精或肥皂洗果蔬。清洗不能保证去除所有微生物或农药残留。</p><small>参考：FDA 果蔬清洗建议；中国本地标准仍需逐项核对。</small></div></article>
+<article class="lesson"><span class="lesson-no">06</span><div><h3>每天应该吃多少水果？</h3><p>中国居民膳食指南（2022）对一般健康成年人提出每天摄入水果 200–350g 的建议。它指全天水果总量，不是每种水果各吃这么多；特殊人群应结合自身情况。</p><small>来源入口：中国营养学会《中国居民膳食指南（2022）》；正式引用请核对原文。</small></div></article>
+</div>
+<div class="notice"><b>数据诚信说明</b><p>当前版本的水果营养数值尚未完成逐条权威核验。空白代表“暂无可靠数据”，不是零。页面不会用估算值伪装成检测结果。</p></div>
+<div class="section-head"><div><p class="eyebrow">SOURCES</p><h2>资料来源入口</h2></div></div><div id="sourceList" class="source-list"></div>
+</section>
+<section id="page-diary" class="page">
+<div class="section-head"><div><p class="eyebrow">MY FRUIT JOURNAL</p><h2>食用记录</h2><p class="muted">记录实际吃了什么，慢慢看见自己的习惯。</p></div></div>
+<form id="recordForm" class="panel">
+<label>水果<select id="recordFruit" required></select></label>
+<div class="form-row"><label>食用日期<input id="recordDate" type="date" required></label><label>食用量（g）<input id="recordAmount" type="number" min="1" max="5000" value="150" required></label></div>
+<div class="form-row"><label>品种（选填）<input id="recordVariety" placeholder="例如：红富士"></label><label>食用方式<select id="recordFormType"><option value="整果/鲜果">整果/鲜果</option><option value="切块">切块</option><option value="果汁">果汁</option><option value="果干">果干</option><option value="其他">其他</option></select></label></div>
+<label>备注（选填）<input id="recordNote" placeholder="例如：饭后、和酸奶搭配等"></label>
+<button class="primary" type="submit">保存这条记录</button>
+</form>
+<div class="stats-grid"><div class="stat"><small>本月记录</small><strong id="monthCount">0</strong><span>条</span></div><div class="stat"><small>本月水果总量</small><strong id="monthGrams">0</strong><span>g</span></div><div class="stat"><small>记录过的种类</small><strong id="kindCount">0</strong><span>种</span></div></div>
+<div class="section-head"><div><p class="eyebrow">YEARLY OVERVIEW</p><h3>年度统计</h3></div><select id="yearSelect" aria-label="选择统计年份"></select></div><div class="stats-grid"><div class="stat"><small>全年摄入量</small><strong id="yearGrams">0</strong><span>g</span></div><div class="stat"><small>记录天数</small><strong id="yearDays">0</strong><span>天</span></div><div class="stat"><small>全年水果种类</small><strong id="yearKinds">0</strong><span>种</span></div></div><div id="yearChart" class="bar-chart"></div><div class="section-head"><div><p class="eyebrow">WEEKLY OVERVIEW</p><h3>近 7 天摄入量</h3></div></div><div id="weeklyChart" class="bar-chart"></div>
+<div class="section-head"><div><p class="eyebrow">HISTORY</p><h3>最近记录</h3></div></div><div id="recordList" class="record-list"></div>
+<div class="backup-actions"><button id="exportBtn" class="secondary">导出备份 JSON</button><button id="csvBtn" class="secondary">导出记录 CSV</button><label class="secondary file-label">导入备份<input id="importInput" type="file" accept="application/json"></label></div>
+<p class="tiny muted">记录仅保存在当前浏览器设备。卸载应用或清除网站数据可能导致记录丢失，请定期导出备份。</p>
+</section>
+<section id="page-favorites" class="page">
+<div class="section-head"><div><p class="eyebrow">MY FAVORITES</p><h2>常吃与收藏</h2><p class="muted">收藏的水果保存在当前设备，可快速查看详情。</p></div></div>
+<div id="favoritesGrid" class="fruit-grid"></div>
+</section>
+<section id="page-tools" class="page">
+<div class="section-head"><div><p class="eyebrow">COMPARE & CALCULATE</p><h2>水果对比与营养计算</h2><p class="muted">只使用已经核验的营养字段进行计算。</p></div></div>
+<div class="detail-section"><h3>水果横向对比</h3><p class="muted">选择2–4种水果，比较现有资料。待核验字段会明确标出。</p><select id="compareSelect" multiple size="7" aria-label="选择要对比的水果"></select><button id="compareBtn" class="primary" type="button" style="margin-top:12px">生成对比表</button><div id="compareResult"></div></div>
+<div class="detail-section"><h3>营养摄入计算器</h3><p class="muted">输入食用重量，按每100g可食部数据折算。未核验数据不参与计算。</p><div class="form-row"><label>水果<select id="calcFruit"></select></label><label>食用量（g）<input id="calcGrams" type="number" min="1" max="5000" value="150"></label></div><button id="calcBtn" class="primary" type="button" style="margin-top:12px">计算营养摄入</button><div id="calcResult"></div></div>
+</section>
+</main>
+<footer><span>果实物语 · Seasonal Fruit Atlas</span><span>以可靠资料为根，以日常饮食为枝。</span><button id="aboutBtn">关于与数据说明</button></footer>
+<div id="toast" class="toast" role="status"></div>
+<script src="assets/js/app.js"></script>
+</body></html>
